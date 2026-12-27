@@ -1,5 +1,7 @@
 # PrevalencIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25698507.svg)](https://doi.org/10.5281/zenodo.25698507)
+
 Estima el VPP, calcula las medidas y explora la prevalencia. Aplicación web de un solo fichero.
 
 **Usar la app:** https://fborrasumh.github.io/prevalencia/
@@ -39,7 +41,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F. (2026). *PrevalencIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F. (2026). *PrevalencIA* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25698507
 
 ## Licencia
 
