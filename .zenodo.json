@@ -1,0 +1,20 @@
+{
+  "title": "PrevalencIA: Estima el VPP, calcula las medidas y explora la prevalencia",
+  "upload_type": "software",
+  "description": "Estima el VPP, calcula las medidas y explora la prevalencia. Estima primero el valor predictivo positivo (VPP) y después explora las medidas diagnósticas y su interpretación. El código calcula las fórmulas paso a paso, los intervalos de confianza cuando corresponden y el efecto de cambiar la prevalencia.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Borrás Rocher, Fernando",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    }
+  ],
+  "keywords": [
+    "ForjaIA",
+    "docencia universitaria",
+    "inteligencia artificial",
+    "aplicación web"
+  ]
+}
